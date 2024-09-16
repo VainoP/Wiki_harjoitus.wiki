@@ -23,3 +23,6 @@ Back tick | Accent grav | `-Markdown koodin alku ja loppu
 Tick | Accent equ | `´`-merkki
 Slash | Kauttaviiva | `/`-merkki
 Backslash | Kenoviiva | `\`
+
+### Harjoitus1
+Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä taulukko, johon tulee 3 saraketta: Nimi suomeksi, Nimi englanniksi ja näppäinkomento. Näppäinkomento koodina (harmaalla pohjalla).
