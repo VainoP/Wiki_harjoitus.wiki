@@ -30,3 +30,5 @@ Backslash | Kenoviiva | `\`
 
 ### Harjoitus1
 Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä taulukko, johon tulee 3 saraketta: Nimi suomeksi, Nimi englanniksi ja näppäinkomento. Näppäinkomento koodina (harmaalla pohjalla).
+
+![Näyttökuva 2024-09-16 133552](https://github.com/user-attachments/assets/78494485-a58c-4814-a9fb-68de836a7413)
