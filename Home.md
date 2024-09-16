@@ -4,15 +4,15 @@
 ## Koodikatkelmat
 Koodikatkelmille eli sniippeteille on oma merkintä, jota ei löydy painikkeista. Se tehdään kolmella ´-merkillä.
 
-´´´python
+```python
 syntymävuosi = input("Syntymävuotesi: ")
 muutettu = int(syntymävuosi)
 nykyvuosi = 2024
 ikä = nykyvuosi - muutettu
 print("Olet " + str(ikä) + "-vuotias" )
-´´´
+```
 ## Taulukot
-Taulukot luodaan pystyviivojen `|` ja tavuviivojen ´-´ avulla. Seuraavassa esimerkissä on kolmen sarakkeen taulukko:
+Taulukot luodaan pystyviivojen `|` ja tavuviivojen `-` avulla. Seuraavassa esimerkissä on kolmen sarakkeen taulukko:
 
 | Englanti | Suomi | Käyttötarkoitus|
 |---|---|---|
